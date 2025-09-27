@@ -1,0 +1,8 @@
+ollama
+ddgs
+requests
+bs4
+readability-lxml
+elevenlabs
+git+https://github.com/openai/whisper.git
+opencv-python
